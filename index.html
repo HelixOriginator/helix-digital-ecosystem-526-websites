@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>The Helix Digital Ecosystem — 526 Websites, Research Projects &amp; Repositories</title>
 <meta name="description" content="An interconnected digital ecosystem of 526 websites, research projects and repositories: independent research, original frameworks, governance concepts and knowledge infrastructure.">
+<meta name="google-site-verification" content="6qcwYwzA6RaAwLVA6G3HBTprB8Bdw4A16uZCF5e9Ar8" />
 <meta name="theme-color" content="#05060f">
 <style>
 :root{
@@ -259,7 +260,7 @@ footer small{display:block;margin-top:22px;color:var(--dim);font-size:.76rem;let
 <section id="directory">
   <div class="wrap">
     <div class="sec-h reveal"><div class="eyebrow">COMPLETE DIGITAL REPOSITORY</div><h2>Project Directory</h2><div class="rule"></div>
-      <p>All 526 websites and repositories, searchable instantly.</p></div>
+      <p>All 526 websites and repositories, numbered 1 to 526 in register order and searchable instantly.</p></div>
     <div class="tools" role="search">
       <div class="row">
         <label class="search"><span class="sr" style="position:absolute;left:-999px">Search projects</span>
@@ -267,6 +268,7 @@ footer small{display:block;margin-top:22px;color:var(--dim);font-size:.76rem;let
           <input id="q" type="search" placeholder="Search by name, keyword, slug, platform or visibility…" autocomplete="off" spellcheck="false"></label>
         <label><span style="position:absolute;left:-999px">Sort by</span>
         <select id="sort">
+          <option value="reg">Register order 1–526</option>
           <option value="az">Alphabetical A–Z</option>
           <option value="za">Alphabetical Z–A</option>
           <option value="plat">Platform</option>
@@ -378,8 +380,9 @@ items.forEach(it=>{
 const empty=document.createElement("div");empty.className="empty";empty.hidden=true;
 empty.innerHTML="No projects match your search. Try fewer words or clear the filters.";grid.appendChild(empty);
 
-const state={q:"",f:"all",sort:"az",cat:-1};
+const state={q:"",f:"all",sort:"reg",cat:-1};
 const cmp={
+  reg:(a,b)=>a.i-b.i,
   az:(a,b)=>a.name.localeCompare(b.name,"en",{sensitivity:"base"})||(a.name<b.name?-1:1),
   za:(a,b)=>cmp.az(b,a),
   plat:(a,b)=>a.p-b.p||cmp.az(a,b),
@@ -421,7 +424,7 @@ $("#sort").addEventListener("change",e=>{state.sort=e.target.value;schedule()});
 $("#chips").addEventListener("click",e=>{
   const b=e.target.closest(".chip[data-f]");if(b){state.f=b.dataset.f;schedule()}
 });
-function clearAll(){state.q="";state.f="all";state.cat=-1;state.sort="az";$("#q").value="";$("#sort").value="az";schedule()}
+function clearAll(){state.q="";state.f="all";state.cat=-1;state.sort="reg";$("#q").value="";$("#sort").value="reg";schedule()}
 $("#clear").addEventListener("click",clearAll);
 document.addEventListener("click",e=>{
   if(e.target.id==="rmcat"){state.cat=-1;schedule()}
