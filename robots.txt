@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://helixoriginator.github.io/helix-digital-ecosystem-526-websites/sitemap.xml
