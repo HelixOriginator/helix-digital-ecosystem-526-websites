@@ -11,9 +11,9 @@ The ecosystem is presented through a visually engaging, responsive, dark-mode `i
 
 | Platform / Category | Count |
 |---|---:|
-| **Total Unique Websites & Repositories** | **526** |
-| Netlify Websites | 281 |
-| GitHub Repositories | 245 |
+| **Total Unique Websites & Repositories** | **532** |
+| Netlify Websites | 285 |
+| GitHub Repositories | 246 |
 | Public GitHub Repositories | 228 |
 | Private GitHub Repositories | 17 |
 
