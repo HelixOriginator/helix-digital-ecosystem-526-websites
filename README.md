@@ -1,5 +1,5 @@
 # 🌐 The Helix Digital Ecosystem
-### A Unified Digital Directory of 526 Websites, Research Projects & Repositories
+### A Unified Digital Directory of 532 Websites, Research Projects & Repositories
 
 **The Helix Digital Ecosystem** is a unified digital directory bringing together 526 websites and repositories across Netlify and GitHub. It showcases a broad collection of independent research, original concepts, AI innovation, governance frameworks, knowledge infrastructure, technology projects and digital resources.
 
